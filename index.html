@@ -145,7 +145,9 @@ kbd{font:inherit;font-size:13px;color:#d8d8d5;display:none}
 input[type=checkbox]{appearance:none;width:44px;height:26px;border-radius:13px;background:#4a4a4a;margin:0;position:relative;cursor:pointer}
 input[type=checkbox]::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .15s}
 input[type=checkbox]:checked{background:var(--red)}input[type=checkbox]:checked::after{left:21px}
-.keys{display:none}
+dl.tl{display:grid;grid-template-columns:max-content 1fr;gap:6px 12px;align-items:center;margin:0 0 12px}.tl dd{margin:0;line-height:1.35}.tl kbd{display:block;font-size:14px;padding:2px 9px 3px}.tl svg{width:20px;height:20px;vertical-align:-4px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}@media (max-height:480px){dl.tl{gap:4px 10px;margin-bottom:6px}.tl dd{font-size:15px}.tl kbd{font-size:13px;padding:0 8px 1px}}
+.keys{display:none}dl.keys{grid-template-columns:max-content 1fr;gap:7px 20px;align-items:baseline;margin:0 0 14px}.keys dd{margin:0}
+kbd{display:inline-block;min-width:30px;padding:2px 9px 3px;border:1px solid #ffffff59;border-radius:7px;background:#ffffff1f;font:600 15px/1.3 Geologica,sans-serif;text-align:center;box-sizing:border-box}
 #hint{max-width:52ch;margin:0 0 16px;padding:12px 16px 14px;border-radius:16px;background:#ffffff1c}#hint h2{margin:0 0 4px;font-size:19px;line-height:1.25;font-weight:700}#hint p{margin:0 0 4px}#hint ul{margin:4px 0 6px;padding:0 0 0 1.1em}#hint li::marker{color:var(--red)}#hint b{font-variant-numeric:tabular-nums}#hint button{min-height:46px;margin-top:10px;padding:0 20px;border-radius:23px;background:var(--red);color:#fff;font-weight:700;font-size:16px}
 #shop-list{list-style:none;margin:0 0 10px;padding:0}#shop-list li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;padding:9px 0;border-top:1px solid #ffffff2e}
 #shop-list li>div:first-child{flex:1 1 210px}#shop-list b,#shop-list span{display:block}#shop-list span{font-size:14px;line-height:1.3;color:#d0d0cd}
@@ -160,7 +162,7 @@ body:has(#sheet:not([hidden])) :is(.side,.ov,#tools,#hud){visibility:hidden}
 summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;width:max-content}summary::before{content:"+";font-size:22px;width:16px}details[open] summary::before{content:"−"}
 summary:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
 input[type=text]{width:9.5em;height:44px;padding:0 12px;border:1px solid #777;border-radius:8px;background:#111;color:#fff;font:600 16px Geologica,sans-serif;text-transform:uppercase;-webkit-user-select:text;user-select:text}
-@media (hover:hover) and (pointer:fine){.keys{display:block}.touch{display:none}}
+@media (hover:hover) and (pointer:fine){.keys{display:block}dl.keys{display:grid}.touch{display:none}}@media (max-height:760px){dl.keys{grid-template-columns:repeat(2,max-content 1fr);gap:6px 14px}}
 @media (min-aspect-ratio:1/1){#sheet{background:linear-gradient(to right,#000d 8%,#0009 42%,#0000 72%)}#sheet>div{max-width:min(620px,54vw)}}
 @media (min-aspect-ratio:1/1) and (max-height:600px){#sheet:has(#hint:not([hidden]))>div{position:relative;max-width:43vw}#hint{position:absolute;left:calc(100% + 18px);top:0;width:min(36vw,400px);margin:0;background:#1c1c1cd9;font-size:15px}#hint p{font-size:15px;margin-bottom:4px}}
 @media (max-height:480px){#sheet h1{font-size:34px}#sheet p{margin-bottom:8px;font-size:15px}}
@@ -168,8 +170,9 @@ input[type=text]{width:9.5em;height:44px;padding:0 12px;border:1px solid #777;bo
 <div id="sheet"><button id="b-lang"></button><div>
  <h1 id="s-title">Тиха ніч</h1>
  <p id="s-text">Ударні дрони йдуть на місто. Зроби так, щоб ніч лишилася тихою. Наздожени кожен перехоплювачем і збий тараном, поки він не дістався житлових районів.</p>
- <div id="s-how"><p class="touch">Торкнися лівої половини екрана: джойстик з’явиться під пальцем. Форсаж швидко зближує, але їсть батарею. Цілься у двигун або корпус: з пошкодженим крилом дрон летить далі. Кнопка з оком змінює палітру тепловізора.</p>
- <p class="keys">WASD або стрілки: політ. Shift: форсаж. Пробіл: гальмо. C: палітра тепловізора. R: новий дрон. F: на весь екран. Цілься у гарячий двигун.</p></div>
+ <div id="s-how"><div class="touch"><dl class="tl"><dt><kbd>Ліворуч</kbd></dt><dd>Торкнися: з’явиться джойстик</dd><dt><kbd>Форсаж</kbd></dt><dd>Газ швидше, але їсть батарею</dd><dt><kbd><svg viewBox="0 0 24 24" role="img" aria-label="Кнопка з оком"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/></svg></kbd></dt><dd>Палітра тепловізора</dd></dl><p>Цілься у двигун або корпус: з пошкодженим крилом дрон летить далі.</p></div>
+ <dl class="keys"><dt><kbd>WASD</kbd> або <kbd>стрілки</kbd></dt><dd>Політ</dd><dt><kbd>Shift</kbd></dt><dd>Форсаж</dd><dt><kbd>Пробіл</kbd></dt><dd>Гальмо</dd><dt><kbd>C</kbd></dt><dd>Палітра тепловізора</dd><dt><kbd>R</kbd></dt><dd>Новий дрон</dd><dt><kbd>F</kbd></dt><dd>На весь екран</dd></dl>
+ <p class="keys">Цілься у гарячий двигун.</p></div>
  <ul id="stats" hidden></ul>
  <div id="hint" hidden></div>
  <div class="row"><button id="go" disabled>Завантаження…</button><button id="quit" class="alt" hidden>Завершити</button><button id="b-fs" class="alt" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fs-in" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="fs-out" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span>На весь екран</span></button></div>
@@ -211,8 +214,8 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem('teplo-'+k))??d
 let EN=store.get('lang','uk')==='en';const tr=(u,e)=>EN?e:u;
 const DICT={'Живлення і керування':'Power and controls','Напруга на банку':'Cell voltage','Напруга батареї':'Battery voltage','Витрачено заряду':'Charge used','Гальмо':'Brake','Пробіл':'Space','Форсаж':'Boost','Струм':'Current','Час польоту':'Flight time','Якість каналу':'Link quality','Сигнал':'Signal','Висота':'Altitude','Швидкість':'Speed','Тяга':'Throttle','Зв’язок і тяга':'Link and throttle','Джойстик керування':'Control stick',
  'Запустити новий дрон':'Launch a new drone','Новий дрон (R)':'New drone (R)','Змінити палітру тепловізора':'Change thermal palette','Палітра (C)':'Palette (C)','Звук':'Sound','Звук (M)':'Sound (M)','На весь екран':'Full screen','На весь екран (F)':'Full screen (F)','Пауза':'Pause','Пауза (Esc)':'Pause (Esc)',
- 'Торкнися лівої половини екрана: джойстик з’явиться під пальцем. Форсаж швидко зближує, але їсть батарею. Цілься у двигун або корпус: з пошкодженим крилом дрон летить далі. Кнопка з оком змінює палітру тепловізора.':'Touch the left half of the screen: the stick appears under your finger. Boost closes the gap fast but drains the battery. Aim for the engine or the body: with a damaged wing the drone flies on. The eye button changes the thermal palette.',
- 'WASD або стрілки: політ. Shift: форсаж. Пробіл: гальмо. C: палітра тепловізора. R: новий дрон. F: на весь екран. Цілься у гарячий двигун.':'WASD or arrows: fly. Shift: boost. Space: brake. C: thermal palette. R: new drone. F: full screen. Aim for the hot engine.',
+ 'Ліворуч':'Left side','Торкнися: з’явиться джойстик':'Touch and the stick appears','Газ швидше, але їсть батарею':'More throttle, but drains the battery','Цілься у двигун або корпус: з пошкодженим крилом дрон летить далі.':'Aim for the engine or the body: with a damaged wing the drone flies on.','Кнопка з оком':'Eye button',
+ 'або':'or','стрілки':'arrows','Політ':'Fly','Палітра тепловізора':'Thermal palette','Новий дрон':'New drone','Цілься у гарячий двигун.':'Aim for the hot engine.',
  'Завершити':'Finish','Майстерня, деталей:':'Workshop, parts:','10 очок дають одну деталь. Куплене лишається назавжди, рівень можна зняти й повернути безкоштовно.':'10 points give one part. What you buy is yours for good, and a level can be taken off and put back for free.',
  'Налаштування':'Settings','Графіка':'Graphics','Звичайна':'Normal','Ультра':'Ultra','Максимум':'Maximum','Збої зв’язку':'Link glitches','Автонаведення':'Aim assist','Інверсія висоти':'Invert pitch','Позивні на екрані':'Call signs on screen','Дрон':'Drone','Пілот':'Pilot',
  'Режим':'Mode','Місто':'City','Об’єкт':'Object','Місце':'Place','Поля':'Fields','Узбережжя':'Coast','Складність':'Difficulty','Звична':'Normal','Адаптивна':'Adaptive'};
