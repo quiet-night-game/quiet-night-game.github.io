@@ -1,0 +1,68 @@
+Quiet Night (Тиха ніч): sound sources
+All recordings are CC0 1.0 or public domain. Credit is optional.
+
+fpv.mp3: the game's own sound
+shahed.mp3: the game's own sound
+Fireworks July 3, 2012 by daveincamas (CC0) http://www.freesound.org/people/daveincamas/sounds/160563/
+wind3.wav by eliasheuninck (CC0) http://www.freesound.org/people/eliasheuninck/sounds/29532/
+Fireworks - explode and fizz.wav by soundmary (CC0) http://www.freesound.org/people/soundmary/sounds/117615/
+Dog barking at night (nice reflection).wav by rickyjezz (CC0) http://www.freesound.org/people/rickyjezz/sounds/122104/
+Vacuum Cleaner switch on, run, switch off 2.aif by DJ Burnham (CC0) http://www.freesound.org/people/DJ%20Burnham/sounds/141682/
+Rain on Plastic Roof.WAV by gynation (CC0) http://www.freesound.org/people/gynation/sounds/82367/
+20120202 Bangkok Thunderstorm by kijjaz (CC0) http://www.freesound.org/people/kijjaz/sounds/144891/
+20120202 Bangkok Thunderstorm by kijjaz (CC0) http://www.freesound.org/people/kijjaz/sounds/144891/
+Alarm beep.wav by are16ocean (CC0) http://www.freesound.org/people/are16ocean/sounds/148297/
+Thunder.wav by chrscrwfrd18 (CC0) http://www.freesound.org/people/chrscrwfrd18/sounds/156993/
+20120720Thunder.wav by daveincamas (CC0) http://www.freesound.org/people/daveincamas/sounds/161519/
+Fire Crackling 01.wav by kingsrow (CC0) http://www.freesound.org/people/kingsrow/sounds/181563/
+Dog barking outside by magnus589 (CC0) http://www.freesound.org/people/magnus589/sounds/184575/
+Lightening.wav by chrscrwfrd18 (CC0) http://www.freesound.org/people/chrscrwfrd18/sounds/156999/
+Lightening.wav by chrscrwfrd18 (CC0) http://www.freesound.org/people/chrscrwfrd18/sounds/156999/
+Splashing Water.wav by rafael45 (CC0) http://www.freesound.org/people/rafael45/sounds/241846/
+Crickets Chirping At Night by Lisa Redfern (Public Domain) https://soundbible.com/2083-Crickets-Chirping-At-Night.html
+Wind by felix.blume (CC0) https://freesound.org/people/felix.blume/sounds/217506/
+100-CC0-SFX/switch_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/lock_open_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/metal_close_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/metal_slam_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/tools_04.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/tools_05.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/tools_08.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/wood_breaking_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-CC0-wood-metal-SFX/wood_breaking_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-cc0-sfx-2/sfx100v2_switch_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-cc0-sfx-2/sfx100v2_thunder_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+25-CC0-bang-sfx/bang_08.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+25-CC0-bang-sfx/cannon_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+25-CC0-bang-sfx/fw_03.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+25-CC0-bang-sfx/fw_04.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+25-CC0-bang-sfx/fw_06.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+40-cc0-water-splash-slime-sfx/loop_water_03.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+40-cc0-water-splash-slime-sfx/splash_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+40-cc0-water-splash-slime-sfx/splash_04.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+40-cc0-water-splash-slime-sfx/splash_05.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+40-cc0-water-splash-slime-sfx/splash_07.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_breaking_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_falling_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_falling_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_falling_03.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_falling_05.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_falling_06.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_hit_03.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_hit_05.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_metal_falling_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_metal_falling_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_rock_breaking_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_rock_falling_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_rock_falling_03.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_rock_falling_09.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+Micro Pack - NazdyNate - Electromagnetic Sounds/NazdyNate - Cell Phone 3.wav (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+Micro Pack - NazdyNate - Electromagnetic Sounds/NazdyNate -Cell Reception 2.wav (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+bb - Fans and Drones (Jul 2021)/Microwave.wav (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+AMBLake_LakeShore_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
+AMBSea_BeachWavesStonesBirds_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
+FGHTImpt_PunchHardest_OS_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
+RAINVege_ForestRain_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
+WINDVege_LightWindTreesBirds_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
+WINDVege_WindTreesBirdsFlies_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
+tnt_explode.ogg, Minetest Game tnt mod (CC0): TumeniNodes, steveygos93, theneedle.tv, frankelmedico
