@@ -66,3 +66,12 @@ RAINVege_ForestRain_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebo
 WINDVege_LightWindTreesBirds_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
 WINDVege_WindTreesBirdsFlies_LOOP_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
 tnt_explode.ogg, Minetest Game tnt mod (CC0): TumeniNodes, steveygos93, theneedle.tv, frankelmedico
+CFX-20130331-UK-DorsetSeaBeach02.wav by Carlvus (CC0) http://www.freesound.org/people/Carlvus/sounds/182613/
+Fire_Loop.wav by ReadeOnly (CC0) http://www.freesound.org/people/ReadeOnly/sounds/186924/
+100-cc0-sfx-2/sfx100v2_stones_01.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+100-cc0-sfx-2/sfx100v2_stones_02.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+75-cc0-breaking-falling-hit-sfx/bfh1_rock_falling_05.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+sci-fi-sounds/Audio/explosionCrunch_001.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+sci-fi-sounds/Audio/explosionCrunch_003.ogg (CC0) https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+fire_loop.ogg, Red Eclipse ambience (CC0) https://github.com/orgs/redeclipse/discussions/1347
+METLImpt_MetalObjDrop_OS_01.ogg, Meta Open Sound (CC0) https://github.com/facebookincubator/Meta-open-sound
