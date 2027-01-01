@@ -195,7 +195,7 @@ input[type=text]{width:9.5em;height:44px;padding:0 12px;border:1px solid #777;bo
 <script type="module">
 const $=i=>document.getElementById(i), V='0.180.0';
 let THREE;
-const sayEN=(()=>{try{return JSON.parse(localStorage.getItem('teplo-lang'))==='en'}catch{return false}})();if(sayEN)$('go').textContent='Loading…';
+window.LANG0=(()=>{try{if((navigator.languages||[navigator.language]).some(l=>/^uk/i.test(l)))return'uk';if(/Europe\/(Kyiv|Kiev|Uzhgorod|Zaporozhye|Simferopol)/.test(Intl.DateTimeFormat().resolvedOptions().timeZone))return'uk'}catch{}return'en'})();const sayEN=(()=>{try{return(JSON.parse(localStorage.getItem('teplo-lang'))||LANG0)==='en'}catch{return LANG0==='en'}})();if(sayEN)$('go').textContent='Loading…';
 try{THREE=await import(`https://cdn.jsdelivr.net/npm/three@${V}/build/three.module.min.js`)}
 catch{try{THREE=await import(`https://unpkg.com/three@${V}/build/three.module.min.js`)}catch{}}
 if(!THREE)$('go').textContent=sayEN?'Could not load 3D. Refresh the page':'Не вдалося завантажити 3D. Онови сторінку';
@@ -211,7 +211,7 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('teplo-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('teplo-'+k,JSON.stringify(v))}catch{}}};
 
 /* Мова: tr('українською','англійською'). Написи з розмітки перекладає словник */
-let EN=store.get('lang','uk')==='en';const tr=(u,e)=>EN?e:u;
+let EN=store.get('lang',window.LANG0)==='en';const tr=(u,e)=>EN?e:u;
 const DICT={'Живлення і керування':'Power and controls','Напруга на банку':'Cell voltage','Напруга батареї':'Battery voltage','Витрачено заряду':'Charge used','Гальмо':'Brake','Пробіл':'Space','Форсаж':'Boost','Струм':'Current','Час польоту':'Flight time','Якість каналу':'Link quality','Сигнал':'Signal','Висота':'Altitude','Швидкість':'Speed','Тяга':'Throttle','Зв’язок і тяга':'Link and throttle','Джойстик керування':'Control stick',
  'Запустити новий дрон':'Launch a new drone','Новий дрон (R)':'New drone (R)','Змінити палітру тепловізора':'Change thermal palette','Палітра (C)':'Palette (C)','Звук':'Sound','Звук (M)':'Sound (M)','На весь екран':'Full screen','На весь екран (F)':'Full screen (F)','Пауза':'Pause','Пауза (Esc)':'Pause (Esc)',
  'Джойстик':'Stick','Торкнися екрана зліва':'Touch the screen on the left','Більше газу — вища швидкість, але швидше сідає батарея':'More throttle gives more speed, but drains the battery faster','Цілься у двигун або корпус: з пошкодженим крилом дрон летить далі.':'Aim for the engine or the body: with a damaged wing the drone flies on.','Кнопка з оком':'Eye button',
